@@ -1,0 +1,3 @@
+Prva nedelja : 
+Postavila sam boju pozadine.
+Sledece nedelje: Dodavanje objekata, osvetljenja...
